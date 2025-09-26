@@ -1,0 +1,6 @@
+#include <stdio.h>
+int main () {
+int idade 30;
+printf ("26: ");
+scanf ("%d" , >30:");
+retorn 0;
